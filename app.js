@@ -1,1 +1,1 @@
-console.log("hello");
+function greet() { return "你好"; }
